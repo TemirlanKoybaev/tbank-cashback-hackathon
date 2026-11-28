@@ -1,0 +1,203 @@
+:root {
+    --canvas: #f3f6fa;
+    --paper: #ffffff;
+    --ink: #172d45;
+    --secondary: #52677c;
+    --line: #dbe5ef;
+    --blue: #2363bb;
+    --blue-dark: #1b519c;
+    --blue-light: #e8f1fc;
+}
+
+[data-testid="stAppViewContainer"], [data-testid="stHeader"] {
+    background: var(--canvas);
+}
+
+[data-testid="stAppViewContainer"] {
+    font-family: Inter, "Segoe UI", sans-serif;
+}
+
+[data-testid="stMainBlockContainer"] {
+    max-width: 108rem;
+    padding: 3.45rem clamp(1rem, 3vw, 3.1rem) 3rem;
+}
+
+[data-testid="stSidebar"] {
+    background: var(--paper);
+    border-right: 1px solid var(--line);
+}
+
+@media (min-width: 1000px) {
+    [data-testid="stSidebar"][aria-expanded="true"] {
+        width: 254px !important;
+        min-width: 254px !important;
+        max-width: 254px !important;
+    }
+}
+
+[data-testid="stSidebarUserContent"] [data-testid="stMarkdownContainer"] p:has(> strong) {
+    color: var(--secondary);
+    font-size: 0.82rem;
+    line-height: 1.55;
+}
+
+[data-testid="stSidebarUserContent"] [data-testid="stMarkdownContainer"] p > strong:first-child {
+    color: var(--ink);
+    font-size: 1.42rem;
+    letter-spacing: -0.042em;
+}
+
+[data-testid="stSidebar"] [data-testid="stPageLink"] a {
+    min-height: 2.7rem;
+    padding: 0.48rem 0.68rem;
+    color: var(--ink);
+    border: 1px solid transparent;
+    border-radius: 0.5rem;
+    font-weight: 550;
+}
+
+[data-testid="stSidebar"] [data-testid="stPageLink"] a:hover,
+[data-testid="stSidebar"] [data-testid="stPageLink"] a[aria-current="page"] {
+    background: var(--blue-light);
+    border-color: #d6e6f9;
+    color: var(--blue-dark);
+}
+
+[data-testid="stSidebar"] [data-testid="stPageLink"] a:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 2px;
+}
+
+.st-key-page_heading {
+    padding: 0.15rem 0 0.34rem;
+    gap: 0.55rem;
+}
+
+.st-key-page_heading h1 {
+    color: var(--ink);
+    font-size: clamp(2rem, 3vw, 3.05rem);
+    letter-spacing: -0.047em;
+    line-height: 1.2;
+    padding: 0 0 0.43rem;
+}
+
+[data-testid="stMain"] h2 {
+    color: var(--ink);
+    font-size: clamp(1.4rem, 2.2vw, 1.9rem);
+    letter-spacing: -0.03em;
+    padding-top: 0.92rem;
+    padding-bottom: 0.27rem;
+    line-height: 1.25;
+}
+
+.st-key-comparison_heading h2 {
+    padding-bottom: 0.48rem;
+}
+
+.st-key-comparison_heading {
+    margin-bottom: 0.28rem;
+}
+
+[data-testid="stMain"] [data-testid="stCaptionContainer"],
+[data-testid="stMain"] [data-testid="stCaptionContainer"] p {
+    color: var(--secondary);
+    opacity: 1;
+    line-height: 1.52;
+}
+
+div[class*="st-key-panel_"] {
+    background: var(--paper);
+    border-color: var(--line);
+    border-radius: 0.74rem;
+}
+
+div[class*="st-key-panel_"] h3 {
+    color: var(--ink);
+    font-size: 1.17rem;
+    font-weight: 660;
+    letter-spacing: -0.025em;
+    padding: 0.15rem 0 0.2rem;
+    line-height: 1.34;
+}
+
+.st-key-panel_controls {
+    margin-bottom: 0.38rem;
+}
+
+.st-key-panel_controls [data-testid="stWidgetLabel"] p {
+    color: var(--secondary);
+    font-size: 0.82rem;
+    font-weight: 560;
+}
+
+.st-key-panel_controls [data-testid="stSelectbox"] .react-aria-ComboBox > div {
+    background: var(--paper);
+    border-color: #bfcedd;
+    min-height: 2.64rem;
+}
+
+.st-key-panel_controls [data-testid="stButtonGroup"] button,
+.st-key-panel_controls [data-testid="stButtonGroup"] [role="radio"] {
+    min-height: 2.64rem;
+}
+
+[data-testid="stMetric"] {
+    background: var(--paper);
+    border-color: var(--line);
+    min-width: 0;
+}
+
+[data-testid="stMetricLabel"] p {
+    color: var(--secondary);
+    font-size: 0.83rem;
+    font-weight: 540;
+    white-space: normal;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--ink);
+    font-size: clamp(1.45rem, 2.15vw, 2.12rem);
+    font-weight: 695;
+    line-height: 1.24;
+    letter-spacing: -0.044em;
+    font-variant-numeric: tabular-nums;
+}
+
+[data-testid="stMetricValue"] > div {
+    padding-block: 0.05em;
+}
+
+@media (min-width: 850px) {
+    .st-key-panel_overview_history,
+    .st-key-panel_overview_budget {
+        min-height: 27.6rem;
+    }
+}
+
+div[class*="st-key-panel_compare_"] [data-testid="stMetric"] {
+    min-height: 6.2rem;
+}
+
+div[class*="st-key-panel_compare_"] [data-testid="stMetricLabel"] {
+    align-items: flex-start;
+    min-height: 2.35rem;
+}
+
+div[class*="st-key-panel_compare_"] [data-testid="stMarkdownContainer"] p + p {
+    margin-top: 0.35rem;
+}
+
+div[class*="st-key-panel_compare_"] [data-testid="stMetricValue"],
+.st-key-panel_overview_budget [data-testid="stMetricValue"] {
+    font-size: clamp(1rem, 1.5vw, 1.28rem);
+}
+
+div[class*="st-key-panel_compare_"] [data-testid="stMetricValue"] > div {
+    white-space: normal;
+    text-overflow: clip;
+}
+
+@media (max-width: 700px) {
+    [data-testid="stMainBlockContainer"] { padding: 3.1rem 1rem 2rem; }
+    [data-testid="stMetricValue"] { font-size: 1.52rem; }
+}

@@ -1,1 +1,8 @@
-data/
+.ruff_cache
+__pycache__
+.agents
+.aws
+.codex
+/.cashback-run-*/
+data
+models

@@ -16,3 +16,9 @@ dependencies = [
     "seaborn>=0.13.2",
     "streamlit>=1.67.0",
 ]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "ruff>=0.17.6",
+]
